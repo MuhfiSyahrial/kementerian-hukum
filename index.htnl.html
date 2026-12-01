@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kementerian Hukum Wilayah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <div class="logo-icon">K</div>
+        <div>
+            <h2>KEMENTERIAN HUKUM</h2>
+            <small>WILAYAH INDONESIA</small>
+        </div>
+    </div>
+
+    <nav>
+        <a onclick="goToSlide(0)">Beranda</a>
+        <a onclick="goToSlide(1)">Profil</a>
+        <a onclick="goToSlide(2)">Layanan</a>
+        <a onclick="goToSlide(3)">Berita</a>
+        <a onclick="goToSlide(4)">Kontak</a>
+    </nav>
+
+    <button class="login-btn" onclick="openLogin()">LOGIN</button>
+</header>
+
+<!-- LOGIN -->
+<div class="modal" id="loginModal">
+    <div class="login-box">
+        <button class="close" onclick="closeLogin()">×</button>
+
+        <div class="logo-icon">K</div>
+        <h2>LOGIN PENGGUNA</h2>
+        <p>Silakan masukkan akun Anda</p>
+
+        <form id="loginForm">
+            <input type="text" id="username"
+                placeholder="Username" required>
+
+            <input type="password" id="password"
+                placeholder="Password" required>
+
+            <button type="submit">MASUK</button>
+        </form>
+
+        <p id="loginMessage"></p>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<section class="dashboard" id="dashboard">
+    <div class="dashboard-content">
+        <div class="logo-icon">K</div>
+        <h1>DASHBOARD PENGGUNA</h1>
+        <h2 id="welcomeUser"></h2>
+        <p>Selamat datang di Sistem Informasi Kementerian Hukum Wilayah.</p>
+
+        <div class="dashboard-card">
+            <h3>STATUS LOGIN</h3>
+            <span>AKTIF</span>
+            <p>Anda berhasil masuk ke dalam sistem.</p>
+        </div>
+
+        <button onclick="logout()" class="logout-btn">LOGOUT</button>
+    </div>
+</section>
+
+<main>
+
+<!-- SLIDE 1 -->
+<section class="slide active" id="slide1">
+    <div class="hero-content">
+        <span class="tag">SELAMAT DATANG</span>
+        <h1>KEMENTERIAN HUKUM</h1>
+        <h2>WILAYAH INDONESIA</h2>
+        <div class="line"></div>
+        <p>
+            Mewujudkan pelayanan hukum yang profesional,
+            transparan, akuntabel dan berintegritas.
+        </p>
+        <button class="primary-btn" onclick="goToSlide(1)">
+            JELAJAHI WEBSITE →
+        </button>
+    </div>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide" id="slide2">
+    <div class="page-content">
+        <span class="tag">TENTANG KAMI</span>
+        <h1>PROFIL KEMENTERIAN</h1>
+        <div class="line"></div>
+        <p>
+            Kementerian Hukum menyelenggarakan urusan
+            pemerintahan di bidang hukum sesuai tugas
+            dan kewenangannya.
+        </p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>VISI</h2>
+                <p>Mewujudkan sistem hukum yang berkeadilan.</p>
+            </div>
+
+            <div class="info-card">
+                <h2>MISI</h2>
+                <p>Meningkatkan kualitas pelayanan hukum.</p>
+            </div>
+
+            <div class="info-card">
+                <h2>INTEGRITAS</h2>
+                <p>Mengedepankan profesionalitas dan akuntabilitas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide" id="slide3">
+    <div class="page-content">
+        <span class="tag">PELAYANAN PUBLIK</span>
+        <h1>LAYANAN HUKUM</h1>
+        <div class="line"></div>
+        <p>Berbagai layanan informasi hukum bagi masyarakat.</p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="number">01</div>
+                <h2>BANTUAN HUKUM</h2>
+                <p>Informasi akses bantuan hukum masyarakat.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="number">02</div>
+                <h2>ADMINISTRASI HUKUM</h2>
+                <p>Informasi pelayanan administrasi bidang hukum.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="number">03</div>
+                <h2>KONSULTASI HUKUM</h2>
+                <p>Edukasi dan informasi permasalahan hukum.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide" id="slide4">
+    <div class="page-content">
+        <span class="tag">INFORMASI TERKINI</span>
+        <h1>BERITA DAN INFORMASI</h1>
+        <div class="line"></div>
+        <p>Informasi kegiatan dan perkembangan pelayanan hukum.</p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="number">01</div>
+                <h2>BERITA KEGIATAN</h2>
+                <p>Informasi kegiatan dan agenda instansi.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="number">02</div>
+                <h2>PENGUMUMAN</h2>
+                <p>Pengumuman dan informasi pelayanan publik.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="number">03</div>
+                <h2>DOKUMENTASI</h2>
+                <p>Informasi dokumentasi kegiatan kelembagaan.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide" id="slide5">
+    <div class="page-content">
+        <span class="tag">HUBUNGI KAMI</span>
+        <h1>KONTAK DAN PENGADUAN</h1>
+        <div class="line"></div>
+        <p>Kami siap memberikan informasi pelayanan kepada masyarakat.</p>
+
+        <div class="contact-box">
+            <h2>KEMENTERIAN HUKUM WILAYAH</h2>
+            <p>Alamat: Isi alamat kantor wilayah</p>
+            <p>Email: Isi email resmi instansi</p>
+            <p>Telepon: Isi nomor layanan resmi</p>
+            <button class="primary-btn" onclick="openLogin()">
+                LOGIN PENGGUNA
+            </button>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- NAVIGASI -->
+<div class="slide-navigation">
+    <button onclick="changeSlide(-1)">❮</button>
+
+    <div class="indicators">
+        <span onclick="goToSlide(0)"></span>
+        <span onclick="goToSlide(1)"></span>
+        <span onclick="goToSlide(2)"></span>
+        <span onclick="goToSlide(3)"></span>
+        <span onclick="goToSlide(4)"></span>
+    </div>
+
+    <span id="slideNumber">01 / 05</span>
+
+    <button onclick="changeSlide(1)">❯</button>
+</div>
+
+<footer>
+    © 2026 Kementerian Hukum Wilayah
+    <p>Sistem Informasi Pelayanan Hukum</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
